@@ -1,4 +1,4 @@
-* [.tar](https://zoozooll.github.io/notes/.tar.html)
+* [一些关于tar压缩的命令](https://zoozooll.github.io/notes/.tar.html)
 * [10个非常有用的Ajax Web 插件 - Web前端 - ITeye资讯 (1)](https://zoozooll.github.io/notes/10%E4%B8%AA%E9%9D%9E%E5%B8%B8%E6%9C%89%E7%94%A8%E7%9A%84Ajax%20Web%20%E6%8F%92%E4%BB%B6%20-%20Web%E5%89%8D%E7%AB%AF%20-%20ITeye%E8%B5%84%E8%AE%AF%20%281%29.html)
 * [10个非常有用的Ajax Web 插件 - Web前端 - ITeye资讯](https://zoozooll.github.io/notes/10%E4%B8%AA%E9%9D%9E%E5%B8%B8%E6%9C%89%E7%94%A8%E7%9A%84Ajax%20Web%20%E6%8F%92%E4%BB%B6%20-%20Web%E5%89%8D%E7%AB%AF%20-%20ITeye%E8%B5%84%E8%AE%AF.html)
 * [15 Essential Compilers and IDEs for CC++ Programmers](https://zoozooll.github.io/notes/15%20Essential%20Compilers%20and%20IDEs%20for%20CC++%20Programmers.html)
